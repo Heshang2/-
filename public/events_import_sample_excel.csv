@@ -1,0 +1,5 @@
+﻿player_id,version_id,event_code,event_time,level_id,system_id,event_detail,player_level,play_duration_minutes,coin_count,stamina_count,fail_count,combat_power,device_fps,network_ms
+1001,1,enter_level,2026-05-12 10:00:00,3,,CSV导入：进入第3关,8,42,180,35,2,2200,58,42
+1001,1,fail_level,2026-05-12 10:08:00,3,,CSV导入：第3关失败,8,50,165,29,3,2200,55,48
+1001,1,quit_game,2026-05-12 10:10:00,3,,CSV导入：失败后退出,8,52,165,29,3,2200,54,51
+1002,1,enter_system,2026-05-12 11:20:00,,2,CSV导入：进入强化系统,7,38,260,42,1,1850,60,36
